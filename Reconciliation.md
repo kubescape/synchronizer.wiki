@@ -1,9 +1,8 @@
 The reconciliation feature was created to ensure data consistency between the synchronizer server and the synchronizer client. It addresses scenarios where objects may have been deleted or have been modified without proper handling, providing a mechanism for periodic reconciliation.
 
-As part of this PR we have added support for Batch message, which is simply an array of the existing supported message.
+As part of this feature, we have added support for Batch message, which is simply an array of the existing supported message.
 A Batch can have a Batch type, which means that the client processing the batch can implement a specific processing function for a specific batch.
 
-The triggering of the periodic reconciliation message will be implemented in a different PR.
 
 
 ```mermaid
